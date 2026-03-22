@@ -1,0 +1,4 @@
+org\psyrioty\magicLootStructures\Commands\MLS.class
+org\psyrioty\magicLootStructures\Core\Objects\MagicLoot.class
+org\psyrioty\magicLootStructures\MagicLootStructures.class
+org\psyrioty\magicLootStructures\Listeners\PluginEvents.class

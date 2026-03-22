@@ -1,0 +1,9 @@
+name: MagicLootStructures
+version: '1.0-SNAPSHOT'
+main: org.psyrioty.magicLootStructures.MagicLootStructures
+api-version: '1.21'
+
+commands:
+  mls:
+    usage: /mls
+    permission: mls.admin
