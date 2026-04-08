@@ -21,7 +21,6 @@ public class PluginEvents implements Listener {
         for(MagicLoot magicLoot: MagicLootStructures.getPlugin().getMagicLoots()){
             if(magicLoot.getLootKey().equals(key)){
                 addLoot(magicLoot, event.getLoot());
-                return;
             }
         }
     }
